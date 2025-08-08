@@ -1,0 +1,6 @@
+locale,ID,name,descr
+de, 100, Renaissance,TestDesc100,
+de, 110, Aufklärung,TestDesc120,
+de, 120, Klassik,TestDesc120,
+de, 130, Gegenwartsliteratur,TestDesc130,
+de, 140, Amerikanischer Realismus,TestDesc140,
